@@ -1,10 +1,11 @@
 /* U365 VSL funnel prototype logic (2 pages). The application sits under the VSL on the same page.
-   Booking uses the LIVE unstoppable365.com consult calendar EPviYyuThyCTe6tGVPLP (HighLevel booking
-   widget, the one /octconsult uses), loaded only when the man reaches the calendar step and prefilled
+   Booking uses the VSL Funnel consult calendar WV8dEZaEOU5mP4kmDtte (HighLevel booking widget; a copy of
+   the live /octconsult calendar EPviYyuThyCTe6tGVPLP, switched 2026-11-22 so bookings get the new pre-call
+   sequence), loaded only when the man reaches the calendar step and prefilled
    with his name, email and phone. A "no" on either qualifier sends him to the existing /protocol page. */
 var U365 = {
-  CALENDAR_ID: 'EPviYyuThyCTe6tGVPLP',
-  CALENDAR_URL: 'https://api.leadconnectorhq.com/widget/booking/EPviYyuThyCTe6tGVPLP',
+  CALENDAR_ID: 'WV8dEZaEOU5mP4kmDtte',
+  CALENDAR_URL: 'https://api.leadconnectorhq.com/widget/booking/WV8dEZaEOU5mP4kmDtte',
   PROTOCOL_URL: 'https://unstoppable365.com/protocol'
 };
 

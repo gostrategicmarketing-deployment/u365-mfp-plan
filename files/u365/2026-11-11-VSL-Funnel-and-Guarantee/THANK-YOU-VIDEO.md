@@ -28,9 +28,15 @@ Come ready to tell my team what you want to work on and what's been getting in t
 
 My team runs these calls, and it's the first step to working with me. [PENDING Josh: what the call covers]
 
-ON SCREEN: REPLY CONFIRM · SAVE THE TIME · BRING YOUR ONE THING
+ON SCREEN: 1. REPLY CONFIRM  2. CHECK YOUR INBOX  3. SAVE THE TIME
 
-Reply CONFIRM to the text, put the call on your calendar, and come ready to talk about the one thing you most want to work on.
+Call's booked. Two things right now, so it actually sticks. `[Phil's line, 2026-11-16]`
+
+First, check your phone. We just texted you. Reply CONFIRM. Your appointment isn't confirmed until you do.
+
+Second, check your inbox now. Not there? Check spam and mark me as a favorite. `[Phil's line; the page says "email", so the sender must really be Sean or the team: CONFIRM sender name with Josh]`
+
+Then put the call on your calendar, and come ready to talk about the one thing you most want to work on.
 
 You put it on the calendar. Now keep that commitment to yourself. I'll let my team take it from here. Let's go.
 
@@ -42,7 +48,7 @@ You put it on the calendar. Now keep that commitment to yourself. I'll let my te
 
 - Gives him a clear reason to attend: talk through his goals, his schedule and how the coaching works. [CONFIRM] Josh and Alejandro must confirm the actual call deliverables. This revision does not promise a twelve-month plan on the consult.
 
-- Keeps three actions in order: reply CONFIRM, save the time, bring one thing to discuss. Match the approved booked page before launch.
+- Keeps the actions in order: reply CONFIRM (said plainly: the appointment is not confirmed until he does, matching the page banner), check the inbox and spam, save the time, bring one thing to discuss. Match the approved booked page before launch.
 
 - Ends by asking him to keep the commitment he just made to himself, in the same voice as the VSL.
 
@@ -56,6 +62,12 @@ Come ready to tell my team what you want to work on and what's been getting in t
 
 My team runs these calls, and it's the first step to working with me.
 
-Reply CONFIRM to the text, put the call on your calendar, and come ready to talk about the one thing you most want to work on.
+Call's booked. Two things right now, so it actually sticks.
+
+First, check your phone. We just texted you. Reply CONFIRM. Your appointment isn't confirmed until you do.
+
+Second, check your inbox now. Not there? Check spam and mark me as a favorite.
+
+Then put the call on your calendar, and come ready to talk about the one thing you most want to work on.
 
 You put it on the calendar. Now keep that commitment to yourself. I'll let my team take it from here. Let's go.
