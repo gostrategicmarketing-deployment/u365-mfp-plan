@@ -43,7 +43,7 @@ Options 1 and 2 promise no body result at all. All three keep the conditions in 
 
 ## The rules it has to fit
 
-- **MFP ($7,500 a year): money back, except for buyers who finance.**
+- **MFP ($6,997, as the live /mfp page shows it): money back, except for buyers who finance.**
 - Protocol ($97/mo) has no guarantee. Leave it that way.
 - No invented guarantees or stats. "100% Results Guaranteed" and "30-Day Money-Back" are banned.
 - No medical or body outcome in the wording (no labs, weight or health results), so the page and VSL stay clear of Meta flags.

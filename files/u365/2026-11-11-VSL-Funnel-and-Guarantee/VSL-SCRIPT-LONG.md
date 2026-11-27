@@ -1,6 +1,6 @@
 # U365 MFP VSL: Sean on camera (landing-page cut, v8 DRAFT, rebuilt from the research)
 
-**Sells:** Mindset, Fitness and Performance (MFP, $7,500 a year). Every lead goes to the consult call with Sean's team. No price on camera.
+**Sells:** Mindset, Fitness and Performance (MFP, $6,997 as the live /mfp page shows it: "paid in full save $500", "0% Interest for 12 Months"). Every lead goes to the consult call with Sean's team. No price on camera.
 **Length:** about 11:00 with the optional story, about 10:00 without (1,713 spoken words) (timings below are edit references; re-time after Sean's read-through). Teleprompter: `TELEPROMPTER-LONG.txt` (rebuild with `make_teleprompters.py`).
 **Speaker:** Sean, real footage only. `[Sean, source]` tags show where a line comes from, for the editor only; revised lines are adaptations, not verbatim quotes. Lines marked **[SEAN]** or **[CONFIRM]** sit in review notes, never in spoken text. Nothing goes live without Rich's green light (since 2026-11-16 Rich is the single reviewer and takes final versions to Sean).
 **Rules:** no dashes; no medical language (labs, medical team, doctors, hormones, peptides, diagnoses, weight-loss or body-change claims); only cleared site proof; men only; no keynote footage without permission; nothing from Dr. J; no "manager", no "No pressure", no named mechanism.
@@ -116,7 +116,7 @@ Step two. A plan you can follow. Custom training I build for you, adjusted as yo
 
 Step three. Do the work, with someone in your corner. Here's what a week looks like. Your training, planned around your job sites. A weekly coaching call, where you check in: what did you say you'd do, what did you do, what got in the way. Between calls, personalized coaching, habit reminders and progress tracking, and we adjust the plan as you go. You've also got a private circle of men doing the same work, and you can reach me directly. `[live /mfp page "What you get"; the weekly review wording is SEAN to confirm]`
 
-> [CONFIRM with Josh] **MFP is group coaching.** On the 2026-11-12 GTM call Josh said the one-on-one program is the $25,000 Brotherhood and that the $7,500 offer is group coaching. So this script no longer says "one-on-one." Confirm: who runs each weekly call (coach or Sean), what "personalized coaching between calls" means in practice, and whether the plan is adjusted per man or per group.
+> [CONFIRM with Josh] **MFP is group coaching.** On the 2026-11-12 GTM call Josh said the one-on-one program is the $25,000 Brotherhood and that the MFP offer is group coaching. So this script no longer says "one-on-one." Confirm: who runs each weekly call (coach or Sean), what "personalized coaching between calls" means in practice, and whether the plan is adjusted per man or per group.
 
 And I coach every man differently. Some guys want a drill sergeant. Some guys need to understand why it matters. Part of my job is figuring out which one you are. `[Sean, podcast 1:04:16]`
 
